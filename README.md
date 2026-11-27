@@ -40,8 +40,8 @@ The RMSE is about 10% of the average sales, so the model performs well.
 **New campaign prediction:** TV = 149k, Radio = 22k, Newspaper = 12k → about **13,890 units**.
 
 ## Files
-- `Lesson_7_lab_sML_regression.ipynb` – Google Colab notebook
-- `Lesson_7_lab_sML_regression.pdf` – notebook exported as PDF with outputs
+- `Lesson_7_lab_sML_regression_Meryulis.ipynb` – Google Colab notebook
+- `Lesson_7_lab_sML_regression_Meryulis.pdf` – notebook exported as PDF with outputs
 - `advertising.csv` – dataset
 
 ## Tools
